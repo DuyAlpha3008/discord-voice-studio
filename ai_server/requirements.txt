@@ -1,0 +1,6 @@
+-r requirements-base.txt
+faster-whisper>=1.1.0
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
+vieneu
+soundfile>=0.12.1
